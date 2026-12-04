@@ -1,4 +1,4 @@
-# Disease Risk Prediction System
+#MediPredict
 
 A machine learning-based web application that predicts the estimated risk of multiple diseases using health-related parameters provided by the user.
 
